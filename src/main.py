@@ -2,7 +2,8 @@ from fastapi import FastAPI
 from fastapi.responses import JSONResponse
 from fastapi.exceptions import RequestValidationError
 from src.api import auth, users, projects, tasks
-from src.database.database import engine, Base, SessionLocal
+from src.database.database import engine, SessionLocal
+from src.database.models import Base
 from src.core.exceptions import NotFoundException, UnauthorizedException, ForbiddenException, BadRequestException
 
 # Create database tables
